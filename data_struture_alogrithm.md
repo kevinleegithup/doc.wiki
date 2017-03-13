@@ -1,0 +1,1 @@
+https://algorithm.yuanbin.me/zh-hans/basics_data_structure/linked_list.html
