@@ -32,3 +32,5 @@ http://www.csdn.net/article/2013-11-07/2817430-design-decisions-for-scaling-your
 #### 在线用户实时推送
 #### 大号拉取 不推送
 #### 不活跃用户落db
+
+http://www.iteye.com/news/31943
