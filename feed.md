@@ -1,8 +1,8 @@
 ### yuedong
 
-拉模式：redis 粉丝、最近feed （冷用户落db）
-       db    内容：         （根据feedid分表）
-推模式：粉丝多的人变为推模式
+* 拉模式：redis 粉丝、最近feed （冷用户落db）
+*        db    内容：         （根据feedid分表）
+* 推模式：粉丝多的人变为推模式
 
 ### facebook
 
