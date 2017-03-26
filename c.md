@@ -14,3 +14,7 @@ http://blog.csdn.net/todd911/article/details/14224249
 ##### while(std::cin>>value) 将istream作为条件时，检测流的状态。当遇到end of file或无效输入（不符合类型），则无效状态
 ##### unix ctrl+D  windows ctrl+Z 文件结束符
 ## 第二章
+##### long在windows中是4字节的。float4字节 float double分别有7和16个有效位   
+           符号-指数-尾数
+           1    8    23
+           1    11   52
