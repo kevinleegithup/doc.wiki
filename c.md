@@ -35,3 +35,6 @@ http://blog.csdn.net/todd911/article/details/14224249
 ##### 头文件不应该保护using声明
 ##### string str=str2;等价于 string str(str2) 拷贝初始化。
 ##### string str; std::cin>>str; string对象会自动忽略开头的空白（换行符、\t）,从第一个字符开始直到下一个空白为止。
+##### getline是包括空白的 得到的string并不包括换行符
+##### string::size_type标准库类型和机器无关的特性：无符号整数
+##### vector是模板
