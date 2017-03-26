@@ -30,3 +30,8 @@ http://blog.csdn.net/todd911/article/details/14224249
 ##### const变量默认只在定义文件有效，多个文件相同定义其实是定义了多个独立变量。加上extern才能共享
 ##### const int &r2=42；常量引用
 ##### double dval=3.14; const int &r2=dval ; 等价于  double dval=3.14; const int temp=dval： const int &r2=temp ;发生了隐式转换，但是因为是const的可以。但是非const的引用就不可以，引用不要绑定到临时变量上。
+
+## 第三章
+##### 头文件不应该保护using声明
+##### string str=str2;等价于 string str(str2) 拷贝初始化。
+##### string str; std::cin>>str; string对象会自动忽略开头的空白（换行符、\t）,从第一个字符开始直到下一个空白为止。
