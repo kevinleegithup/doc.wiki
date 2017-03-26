@@ -27,3 +27,6 @@ http://blog.csdn.net/todd911/article/details/14224249
 ##### int *p1, p2  ;  p1是指针 p2不是
 ##### int *p;  int* &r2=p ; 指向指针的引用
 ##### const int i=get_size(); 运行时初始化 const int j=42; 编译时初始化
+##### const变量默认只在定义文件有效，多个文件相同定义其实是定义了多个独立变量。加上extern才能共享
+##### const int &r2=42；常量引用
+##### double dval=3.14; const int &r2=dval ; 等价于  double dval=3.14; const int temp=dval： const int &r2=temp ;发生了隐式转换，但是因为是const的可以。但是非const的引用就不可以，引用不要绑定到临时变量上。
