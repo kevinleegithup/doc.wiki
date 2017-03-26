@@ -10,7 +10,7 @@ http://blog.csdn.net/todd911/article/details/14224249
 ## 第一章
 ##### unix $? 程序的返回值
 ##### iostream istream ostream cin cout cerr clog
-### std::endl 操作符manipulator 结束当前行 同时将设备关联的buffer刷到设备
-### while(std::cin>>value) 将istream作为条件时，检测流的状态。当遇到end of file或无效输入（不符合类型），则无效状态
-### unix ctrl+D  windows ctrl+Z 文件结束符
+##### std::endl 操作符manipulator 结束当前行 同时将设备关联的buffer刷到设备
+##### while(std::cin>>value) 将istream作为条件时，检测流的状态。当遇到end of file或无效输入（不符合类型），则无效状态
+##### unix ctrl+D  windows ctrl+Z 文件结束符
 ## 第二章
