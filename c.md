@@ -41,4 +41,8 @@ http://blog.csdn.net/todd911/article/details/14224249
        std::vector<int> v(10);
        std::vector<int> v3(10,1);
        std::vector<int> v2{10};错误：在 C++98 中‘v2’必须由构造函数而不是‘{...}’初始化
-##### vector<int>::size_type
+##### vector<int>::size_type 而不是 vector::size_type
+##### 迭代器提供了对对象的间接访问 *iter返回所指元素的引用
+
+## 第四章
+##### 
