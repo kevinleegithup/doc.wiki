@@ -38,3 +38,6 @@ http://blog.csdn.net/todd911/article/details/14224249
 ##### getline是包括空白的 得到的string并不包括换行符
 ##### string::size_type标准库类型和机器无关的特性：无符号整数
 ##### vector是模板
+  std::vector<int> v(10);
+  std::vector<int> v3(10,1);
+  std::vector<int> v2{10};错误：在 C++98 中‘v2’必须由构造函数而不是‘{...}’初始化
