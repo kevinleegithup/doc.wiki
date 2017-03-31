@@ -6,6 +6,9 @@ http://blog.csdn.net/haoel/article/details/2886
 浮点数的实现
 http://blog.csdn.net/todd911/article/details/14224249
 
+C++对象模型及测试
+http://www.jianshu.com/p/060efa58875d?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io
+
 # c++ primer
 ## 第一章
 ##### unix $? 程序的返回值
