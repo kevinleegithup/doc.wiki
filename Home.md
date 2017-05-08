@@ -17,6 +17,8 @@
 
 [社区发现](https://github.com/kevinleegithup/doc/wiki/社区发现)
 
+[逻辑回归](https://github.com/kevinleegithup/doc/wiki/逻辑回归)
+
 ### 悦动
 [feed](https://github.com/kevinleegithup/doc/wiki/feed)
 
@@ -30,8 +32,21 @@
 
 [角色控制](https://github.com/kevinleegithup/doc/wiki/角色控制)
 
+[负载均衡、容灾](https://github.com/kevinleegithup/doc/wiki/负载均衡、容灾)
+
+[腾讯云问题](https://github.com/kevinleegithup/doc/wiki/运营问题)
+
+[问题](https://github.com/kevinleegithup/doc/wiki/问题)
+
+[队列](https://github.com/kevinleegithup/doc/wiki/队列)
+
 ### 规划
 [规划](https://github.com/kevinleegithup/doc/wiki/规划)
+
+[项目](https://github.com/kevinleegithup/doc/wiki/项目)
+
+### 接入调度
+[调度](https://github.com/kevinleegithup/doc/wiki/调度)
 
 ### 电视
 [人民的名义](https://github.com/kevinleegithup/doc/wiki/人民的名义)
