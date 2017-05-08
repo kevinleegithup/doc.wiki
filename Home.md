@@ -12,6 +12,7 @@
 ### 机器学习
 [机器学习](https://github.com/kevinleegithup/doc/wiki/机器学习)
 
+[社区发现](https://github.com/kevinleegithup/doc/wiki/社区发现)
 
 ### 悦动
 [feed](https://github.com/kevinleegithup/doc/wiki/feed)
