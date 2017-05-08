@@ -50,3 +50,5 @@
 
 ### 电视
 [人民的名义](https://github.com/kevinleegithup/doc/wiki/人民的名义)
+
+[奇葩说](https://github.com/kevinleegithup/doc/wiki/奇葩说)
