@@ -13,13 +13,16 @@
 [机器学习](https://github.com/kevinleegithup/doc/wiki/机器学习)
 
 
-
 ### 悦动
 [feed](https://github.com/kevinleegithup/doc/wiki/feed)
 
 [分段计步](https://github.com/kevinleegithup/doc/wiki/分段计步)
 
 [活动](https://github.com/kevinleegithup/doc/wiki/活动)
+
+[演进](https://github.com/kevinleegithup/doc/wiki/演进)
+
+[监控报警(核心指标)](https://github.com/kevinleegithup/doc/wiki/监控报警(核心指标))
 
 ### 电视
 [人民的名义](https://github.com/kevinleegithup/doc/wiki/人民的名义)
