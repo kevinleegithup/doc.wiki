@@ -9,10 +9,17 @@
 
 [异地容灾](https://github.com/kevinleegithup/doc/wiki/异地容灾)
 
+### 机器学习
+[机器学习](https://github.com/kevinleegithup/doc/wiki/机器学习)
+
+
+
 ### 悦动
 [feed](https://github.com/kevinleegithup/doc/wiki/feed)
 
 [分段计步](https://github.com/kevinleegithup/doc/wiki/分段计步)
+
+[活动](https://github.com/kevinleegithup/doc/wiki/活动)
 
 ### 电视
 [人民的名义](https://github.com/kevinleegithup/doc/wiki/人民的名义)
