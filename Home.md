@@ -1,2 +1,11 @@
-### 程序
+### 编程语言
 [c c++](https://github.com/kevinleegithup/doc/wiki/c)
+
+### 数据机构 算法
+[数据结构算法](https://github.com/kevinleegithup/doc/wiki/data_struture_alogrithm)
+
+### DB
+[DB](https://github.com/kevinleegithup/doc/wiki/SQL)
+
+### 悦动
+[feed](https://github.com/kevinleegithup/doc/wiki/feed)
