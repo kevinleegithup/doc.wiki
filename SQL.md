@@ -7,3 +7,7 @@ https://fauna.com/blog/distributed-consistency-at-scale-spanner-vs-calvin 分布
 mysql数据库单进程，多线程的程序，通过多个线程之前的配合来完成运作： IO read线程 IO write线程  主线程 定时刷新 （前、后台）
 
 http://zhongmingmao.me/2017/05/13/innodb-btree-index/?hmsr=toutiao.io&utm_medium=toutiao.io&utm_source=toutiao.io B+树
+
+http://cs-www.cs.yale.edu/homes/dna/papers/calvin-sigmod12.pdf calvin
+
+Amazon Aurora: Design Considerations for High Throughput Cloud-Native Relational Databases  ----------分离存储层
