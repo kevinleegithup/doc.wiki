@@ -11,3 +11,5 @@ http://zhongmingmao.me/2017/05/13/innodb-btree-index/?hmsr=toutiao.io&utm_medium
 http://cs-www.cs.yale.edu/homes/dna/papers/calvin-sigmod12.pdf calvin
 
 Amazon Aurora: Design Considerations for High Throughput Cloud-Native Relational Databases  ----------分离存储层
+
+https://timyang.net/tag/paxos/
