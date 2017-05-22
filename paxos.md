@@ -11,3 +11,5 @@ https://zhuanlan.zhihu.com/lynncui
 http://oceanbase.org.cn/?page_id=191
 
 https://www.zhihu.com/question/19868791
+
+https://fauna.com/blog/distributed-consistency-at-scale-spanner-vs-calvin
