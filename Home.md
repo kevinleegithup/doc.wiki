@@ -9,6 +9,8 @@
 
 [异地容灾](https://github.com/kevinleegithup/doc/wiki/异地容灾)
 
+[paxos](https://github.com/kevinleegithup/doc/wiki/paxos)
+
 ### 网络
 [网络](https://github.com/kevinleegithup/doc/wiki/网络)
 
