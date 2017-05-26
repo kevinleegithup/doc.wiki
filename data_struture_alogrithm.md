@@ -5,3 +5,5 @@ https://wizardforcel.gitbooks.io/the-art-of-programming-by-july/content/02.01.ht
 https://whosemario.gitbooks.io/interview-book/content/mao_pao_pai_xu.html
 
 https://soulmachine.gitbooks.io/algorithm-essentials/content/cpp/string/atoi.html
+
+https://siddontang.gitbooks.io/leetcode-solution/content/linked_list/copy_list_with_random_pointer.html
