@@ -21,3 +21,5 @@ https://zhuanlan.zhihu.com/newsql
 http://www.sohu.com/a/114408897_465979
 
 http://www.zenlife.tk/raft-fault-tolerance.md
+
+https://github.com/maemual/raft-zh_cn/blob/master/raft-zh_cn.md
