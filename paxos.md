@@ -17,3 +17,7 @@ https://fauna.com/blog/distributed-consistency-at-scale-spanner-vs-calvin
 http://www.jianshu.com/p/8500882ab38c
 
 https://zhuanlan.zhihu.com/newsql
+
+http://www.sohu.com/a/114408897_465979
+
+http://www.zenlife.tk/raft-fault-tolerance.md
